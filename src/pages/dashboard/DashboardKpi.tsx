@@ -100,12 +100,12 @@ const DashboardKpi: React.FC = () => {
           </div>
           <div className="chart-wrapper">
             <ResponsiveContainer width="100%" height={260}>
-              <BarChart data={craneEfficiencyData}>
+              <BarChart data={craneEfficiencyData} barSize={32} barCategoryGap="20%">
                 <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="rgba(255,255,255,0.1)" />
                 <XAxis dataKey="name" stroke="#727272" fontSize={12} />
                 <YAxis stroke="#727272" fontSize={12} />
                 <Tooltip />
-                <Bar dataKey="efficiency" fill="#3b82f6" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="efficiency" fill="#1ba86d" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
             
